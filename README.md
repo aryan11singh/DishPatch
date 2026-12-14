@@ -138,7 +138,7 @@ uv run pytest
 
 ## Author
 
-**Aryan Singh**
+### Aryan Singh
 
 - **Email:** [111aryansingh2004@gmail.com](mailto:111aryansingh2004@gmail.com)
 - **GitHub:** [@aryan11singh](https://github.com/aryan11singh)
