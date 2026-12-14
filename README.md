@@ -2,6 +2,8 @@
 
 A stateful multi-turn AI restaurant ordering and kitchen lifecycle agent built with LangGraph, Groq, and FastAPI.
 
+**Live Demo:** [Streamlit App](https://restaurants-agents.streamlit.app/) | **Backend API:** [FastAPI Docs](https://restaurant-agent-oarq.onrender.com/docs)
+
 ## Overview
 
 **DishPatch** is an end-to-end intelligent restaurant ordering system built with LangGraph and Groq. It manages conversational state across multi-turn interactions using a FastAPI backend with MemorySaver, validates orders against real-time menu inventory, simulates kitchen preparation and delivery workflows, and provides an intuitive chat interface via Streamlit.
