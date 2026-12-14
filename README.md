@@ -53,8 +53,8 @@ graph TD
 | **Dynamic Order Extraction**    | Uses Groq's structured outputs via Pydantic to accurately parse dish names, quantities, and intent (e.g., ordering vs. unrelated chat).      |
 | **Stateful LangGraph Workflow** | Maintains strict conversational and order state using `MemorySaver`, allowing multi-turn conversations and human-in-the-loop confirmation.   |
 | **Inventory Verification**      | Dynamically checks requested items against a live menu dictionary. Handles partial orders by routing back to the user for approval.          |
-| **Fault-Tolerant Execution**    | Implements retries (3 order attempts, 2 cook attempts, 2 serve attempts) simulating real-world kitchen and serving failures. |
-| **Production Architecture**     | Fully containerized, with a FastAPI backend on Render and a Streamlit chat interface.                              |
+| **Fault-Tolerant Execution**    | Implements retries (3 order attempts, 2 cook attempts, 2 serve attempts) simulating real-world kitchen and serving failures.                 |
+| **Production Architecture**     | Fully containerized, with a FastAPI backend on Render and a Streamlit chat interface.                                                        |
 
 ---
 
@@ -138,8 +138,9 @@ uv run pytest
 
 ## Author
 
-**Aryan Singh**  
-- **Email:** [111aryansingh2004@gmail.com](mailto:111aryansingh2004@gmail.com)  
+**Aryan Singh**
+
+- **Email:** [111aryansingh2004@gmail.com](mailto:111aryansingh2004@gmail.com)
 - **GitHub:** [@aryan11singh](https://github.com/aryan11singh)
 
 ---
@@ -147,5 +148,3 @@ uv run pytest
 ## License
 
 MIT - see [LICENSE](LICENSE).
-
-
